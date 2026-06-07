@@ -1,0 +1,3 @@
+title,property_type,price_yen,address,station_name,walking_minutes,area_sqm,layout,building_age_years,latitude,longitude,source_site,source_url
+インポートサンプル物件A,中古,45000000,東京都杉並区阿佐谷北1-1-1,阿佐ケ谷駅,8,55.0,2LDK,16,35.7045,139.6363,サンプル不動産,https://example.com/property/sample-a
+インポートサンプル物件B,新築,72000000,東京都江東区東陽3-2-2,東陽町駅,6,64.0,2LDK,0,35.6730,139.8160,サンプル不動産,https://example.com/property/sample-b
